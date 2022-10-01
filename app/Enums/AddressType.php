@@ -9,7 +9,7 @@ namespace App\Enums;
 
 
 /**
- * Class AddressTypoe
+ * Class AddressType
  *
  * @author  Zura Sekhniashvili <zurasekhniashvili@gmail.com>
  * @package App\Enums
